@@ -1,0 +1,231 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Ferot",
+  "link2": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Sorting check",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Policies",
+  "text3": "What we take, how pickups and estimates work, and what happens to your details.",
+  "text4": "Privacy",
+  "text5": "Accepted materials",
+  "text6": "Contamination",
+  "text7": "Pickup",
+  "text8": "Cancellations",
+  "text9": "Estimate terms",
+  "text10": "Privacy",
+  "text11": "This site has no server that receives your form. It writes a WhatsApp message, and your details reach us only when you press send.",
+  "text12": "In your browser",
+  "text13": "A draft of your form, your theme choice and up to 20 recent references are stored in this browser. Use “Remove draft” on the form to delete a draft. It is also removed when you continue to WhatsApp. On a shared computer, clear the browser data when you finish.",
+  "text14": "After you message us",
+  "text15": "We use your name, number and address to arrange the pickup. Ask us on WhatsApp to correct or delete them. WhatsApp has its own privacy policy.",
+  "text16": "Accepted materials",
+  "text17": "We collect paper, cardboard, clean rigid plastic, metal, whole glass jars and bottles, and small electronics. The lists on each material page are samples and can change with our buyers.",
+  "text18": "We do not take food waste, medical waste, chemicals, gas cylinders, loose batteries, tube lights, broken glass or building rubble.",
+  "text19": "The crew can refuse an item at the gate if it is unsafe or not on the list.",
+  "text20": "Contamination",
+  "text21": "A bag is contaminated when it holds food, oil, liquid, wet paper or a different material. We may leave that bag with you or ask you to sort it again.",
+  "text22": "If medical waste, needles or chemicals are found, the crew stops handling the load. Please tell us straight away if something went in by mistake.",
+  "text23": "Pickup",
+  "text24": "A request is not a booking. A pickup is agreed when we confirm the day with you on WhatsApp or by phone.",
+  "text25": "Route days are samples and can change with traffic, weather and holidays.",
+  "text26": "Someone should be at the gate to see the bags weighed.",
+  "text27": "Keep each bag under 15 kg.",
+  "text28": "Business rounds start only after both sides agree to written terms.",
+  "text29": "Cancellations",
+  "text30": "Message us as early as you can if you need to change or cancel. There is no cancellation fee in this sample policy.",
+  "text31": "If we cannot come, we will tell you and suggest another day. This site cannot show whether the van is on its way.",
+  "text32": "Estimate terms",
+  "text33": "An estimate is the weight multiplied by a sample rate, minus the sample pickup charge for your area. A bag is converted to kg with a typical figure for that material.",
+  "text34": "It is not an offer to buy.",
+  "text35": "Electronics are left out, because we price them after we see them.",
+  "text36": "The pickup charge is dropped from the weight shown on the slip, on route areas only.",
+  "text37": "The final weight, acceptance and charge are confirmed by the operator at your gate.",
+  "text38": "This site never takes a payment and never asks for card or mobile banking details.",
+  "text39": "Got a bag by the door?",
+  "link8": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text40": "Ferot means “returned”. We collect sorted material from homes and small businesses in Dhaka.",
+  "text41": "Collection",
+  "link9": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Estimate",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text42": "Rules",
+  "link14": {
+    "text": "Check before bagging",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Accepted materials",
+    "href": "/policy#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Contamination",
+    "href": "/policy#contamination",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Cancellations",
+    "href": "/policy#cancellations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text43": "Contact",
+  "link19": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text44": "Sample rates and routes",
+  "text45": "No payment on this site",
+  "text46": "Ferot",
+  "link20": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Sorting check",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text47": "Not sure if we take it? Ask us"
+}

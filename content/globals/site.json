@@ -1,0 +1,16 @@
+{
+  "name": "Ferot",
+  "tagline": "",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "Ferot",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": []
+}

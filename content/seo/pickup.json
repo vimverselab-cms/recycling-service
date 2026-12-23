@@ -1,0 +1,37 @@
+{
+  "title": "Request a household recycling pickup — Ferot",
+  "description": "Choose your materials, area and preferred day, see an indicative estimate and send the request on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/1555199/pexels-photo-1555199.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Request a household recycling pickup — Ferot",
+    "description": "Choose your materials, area and preferred day, see an indicative estimate and send the request on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Household recycling pickup",
+    "serviceType": "Recycling collection",
+    "provider": {
+      "@type": "Organization",
+      "name": "Ferot",
+      "areaServed": "Dhaka, Bangladesh"
+    },
+    "areaServed": "Dhaka, Bangladesh"
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F5EF\">"
+  ]
+}

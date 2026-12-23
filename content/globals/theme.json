@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#245B48",
+    "primaryContrast": "#FFFDF8",
+    "background": "#F7F5EF",
+    "surface": "#FFFDF8",
+    "surfaceAlt": "#ECE9DE",
+    "text": "#252A27",
+    "muted": "#59625C",
+    "border": "#DDD9CB"
+  },
+  "fonts": {
+    "heading": "'Young Serif', serif",
+    "body": "'Barlow', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

@@ -1,0 +1,346 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Ferot",
+  "link2": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Sorting check",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Sorted paper, cans and bottles, collected from your door",
+  "text3": "We collect reusable material from homes and small businesses in Dhaka. Keep each kind in its own bag, tell us where you are, and we will reply on WhatsApp.",
+  "text4": "Which area are you in?",
+  "text5": "Choose an area",
+  "link8": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text6": "What we collect",
+  "text7": "Six kinds of material, each with its own rules. Open one to see the full list of what goes in and what stays out.",
+  "text8": "Rates are samples from",
+  "text9": ". What a buyer pays changes from week to week.",
+  "text10": "Check before bagging",
+  "text11": "One dirty jar or wet bundle can spoil a whole bag. These four checks take a minute.",
+  "text12": "Is it empty?",
+  "text13": "Pour out the last of it. No food, oil or liquid left inside.",
+  "text14": "Is it rinsed?",
+  "text15": "A quick rinse with used washing water is enough.",
+  "text16": "Is it dry?",
+  "text17": "Wet paper goes mouldy. Let jars and bottles drain first.",
+  "text18": "Is it alone?",
+  "text19": "One material in each bag. No batteries, needles or broken glass.",
+  "link9": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text20": "Can this go in the bag?",
+  "text21": "Search everyday things",
+  "text22": "That is not on our list yet. Send us a photo and we will tell you.",
+  "link10": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "image1": {
+    "src": "https://images.pexels.com/photos/7512867/pexels-photo-7512867.jpeg?auto=compress&cs=tinysrgb&w=900&h=1100&fit=crop",
+    "alt": "Hands sorting empty plastic bottles and tubs at a kitchen counter",
+    "title": null,
+    "width": 900,
+    "height": 1100,
+    "loading": "lazy"
+  },
+  "text23": "How a pickup works",
+  "text24": "Sort",
+  "text25": "Keep each material apart as you use it. Rinse, dry and tie.",
+  "text26": "Request",
+  "text27": "Fill in the form. It writes a WhatsApp message with a reference, and you press send.",
+  "text28": "Confirm",
+  "text29": "A person replies with the day, what we can take and any charge. Nothing is booked before that.",
+  "text30": "Collect",
+  "text31": "We check and weigh the bags with you at the gate. If something cannot go, it stays with you.",
+  "text32": "Where the van goes, day by day",
+  "text33": "This is a sample weekly route. A listed day means we usually pass by, not that a place is held for you. We are closed on Friday.",
+  "text34": "Find your area",
+  "text35": "Show",
+  "text36": "All areas",
+  "text37": "On a route",
+  "text38": "Ask first",
+  "text39": "That area is not on our list",
+  "text40": "We may still be able to help with a larger load. Send us the address on WhatsApp.",
+  "text41": "Show all areas",
+  "link11": {
+    "text": "Ask on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text42": "What might a pickup be worth?",
+  "text43": "Choose a material and a rough amount. We multiply the weight by a sample rate and take off the pickup charge.",
+  "text44": "Material",
+  "text45": "Amount",
+  "text46": "Bags",
+  "text47": "Kg",
+  "text48": "Area",
+  "text49": "Not chosen",
+  "text50": "What this estimate assumes",
+  "text51": "A bag is a packed 50 litre sack. The weight for each material is a typical figure, not yours.",
+  "text52": "Rates are samples from",
+  "text53": ", for clean and dry material.",
+  "text54": "On a route, the pickup charge is dropped for heavier loads.",
+  "text55": "We weigh the bags at your gate. The operator decides the final amount and what is accepted.",
+  "text56": "Estimate slip",
+  "link12": {
+    "text": "Use this in a request",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text57": "Not an offer. Final weight, acceptance and charge are confirmed by the operator.",
+  "text58": "Where it goes next",
+  "text59": "We sort again in our shed and sell each material to buyers who process it. This is what usually happens to it.",
+  "text60": "Paper and cardboard",
+  "text61": "Mixed with water into pulp, cleaned and pressed into new sheets or board. Fibres get shorter each time, so it cannot go round forever.",
+  "text62": "Metal",
+  "text63": "Separated into steel and aluminium, then melted.",
+  "text64": "Glass",
+  "text65": "Sorted by colour, crushed and melted again with new material.",
+  "text66": "Rigid plastic",
+  "text67": "Sorted by type, washed and cut into flakes for new plastic goods.",
+  "text68": "Small electronics",
+  "text69": "Checked for reuse first. The rest goes to a buyer who takes it apart.",
+  "text70": "We do not publish a carbon figure or a recycling rate, because we do not measure one. We also cannot promise which factory your bag ends up in.",
+  "image2": {
+    "src": "https://images.pexels.com/photos/8583123/pexels-photo-8583123.jpeg?auto=compress&cs=tinysrgb&w=1100&h=900&fit=crop",
+    "alt": "Cafe counter with a coffee machine and one person at work",
+    "title": null,
+    "width": 1100,
+    "height": 900,
+    "loading": "lazy"
+  },
+  "text71": "Run an office, cafe or shop?",
+  "text72": "Ask about a weekly, fortnightly or monthly round. Tell us what piles up and how much space you have, and we will suggest containers.",
+  "link13": {
+    "text": "Plan a business round",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text73": "Before you ask us to come",
+  "text74": "Something else on your mind? Write to us or call.",
+  "link14": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text75": "Will I be paid, or do I pay?",
+  "text76": "It depends on the load. Paper, plastic and metal have a sample rate, and each area has a pickup charge. A heavy bag of metal may earn you something. A single bag of glass will probably cost you the charge.",
+  "text77": "Is my pickup booked when I send the form?",
+  "text78": "No. The form opens WhatsApp with a message. The pickup is agreed only when a person replies and you both settle on a day.",
+  "text79": "How clean is clean enough?",
+  "text80": "No food, oil or liquid left, and dry to the touch. You do not need soap for most things, and labels can stay on.",
+  "text81": "Why do you not take polythene bags?",
+  "text82": "They wrap around everything else during sorting and our sample buyers do not want them mixed in. Reuse them, or ask your supermarket whether it takes them back.",
+  "text83": "Can I put everything in one bag?",
+  "text84": "Please do not. Broken glass gets into paper, and leftover liquid gets into everything. Small amounts can go in separate shopping bags inside one sack.",
+  "text85": "What about old batteries?",
+  "text86": "Keep them at home, away from heat, with tape over the ends. Message us before you give them to anyone. A swollen or leaking battery should not go in any bag.",
+  "text87": "Can I follow the van on a map?",
+  "text88": "No. This site has no live tracking. We message you when we are on the way.",
+  "text89": "Got a bag by the door?",
+  "link15": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text90": "Ferot means “returned”. We collect sorted material from homes and small businesses in Dhaka.",
+  "text91": "Collection",
+  "link16": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Estimate",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text92": "Rules",
+  "link21": {
+    "text": "Check before bagging",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Accepted materials",
+    "href": "/policy#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Contamination",
+    "href": "/policy#contamination",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Cancellations",
+    "href": "/policy#cancellations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text93": "Contact",
+  "link26": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text94": "Sample rates and routes",
+  "text95": "No payment on this site",
+  "text96": "Ferot",
+  "link27": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Sorting check",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text97": "Not sure if we take it? Ask us"
+}

@@ -1,0 +1,252 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Ferot",
+  "link2": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Sorting check",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "A regular round for your office, cafe or shop",
+  "text3": "Cartons by the back door, cans under the counter, paper beside the printer. Tell us what builds up and we will propose a round that fits.",
+  "text4": "Weekly, fortnightly or monthly visits",
+  "text5": "Crates or sacks, if you need them",
+  "text6": "A written agreement before anything starts",
+  "image1": {
+    "src": "https://images.pexels.com/photos/14110993/pexels-photo-14110993.jpeg?auto=compress&cs=tinysrgb&w=900&h=800&fit=crop",
+    "alt": "Cafe worker preparing food behind a counter",
+    "title": null,
+    "width": 900,
+    "height": 800,
+    "loading": "lazy"
+  },
+  "text7": "A draft is saved in this browser only.",
+  "text8": "Remove draft",
+  "text9": "What kind of place is it?",
+  "text10": "Business name",
+  "text11": "What builds up?",
+  "text12": "We filled in a typical mix. Change it to match yours.",
+  "text13": "Approximate weight for each visit (kg)",
+  "text14": "How often, and in what?",
+  "text15": "Visits you would like",
+  "text16": "Containers",
+  "text17": "This tells us what you want. It does not reserve a round or containers.",
+  "text18": "Where are you, and who do we speak to?",
+  "text19": "Service area",
+  "text20": "Choose an area",
+  "text21": "Address",
+  "text22": "Contact person",
+  "text23": "Mobile number",
+  "text24": "Loading or access note (optional)",
+  "text25": "I understand this is an inquiry, not a service contract.",
+  "text26": "Continue on WhatsApp",
+  "text27": "Read the",
+  "link8": {
+    "text": "pickup terms",
+    "href": "/policy#pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text28": "and",
+  "link9": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text29": "Round sheet",
+  "text30": "A summary of what you asked for. Schedule, fees and containers are agreed in writing.",
+  "text31": "What we settle before the first visit",
+  "text32": "A look at the space",
+  "text33": "We visit or ask for photos to see where bags can stand and how the van gets in.",
+  "text34": "A trial pickup",
+  "text35": "One collection shows the real weight and how clean the material is.",
+  "text36": "Written terms",
+  "text37": "Days, containers, charges and how either side can stop. Nothing recurs until both sides agree.",
+  "text38": "Got a bag by the door?",
+  "link10": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text39": "Ferot means “returned”. We collect sorted material from homes and small businesses in Dhaka.",
+  "text40": "Collection",
+  "link11": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Estimate",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "Rules",
+  "link16": {
+    "text": "Check before bagging",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Accepted materials",
+    "href": "/policy#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Contamination",
+    "href": "/policy#contamination",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Cancellations",
+    "href": "/policy#cancellations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text42": "Contact",
+  "link21": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text43": "Sample rates and routes",
+  "text44": "No payment on this site",
+  "text45": "Ferot",
+  "link22": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Sorting check",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text46": "Not sure if we take it? Ask us"
+}

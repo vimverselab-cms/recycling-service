@@ -1,0 +1,241 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Ferot",
+  "link2": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Sorting check",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "Request a household pickup",
+  "text3": "Tell us what you have and where it is. We reply on WhatsApp to agree the day, so sending this form does not book anything.",
+  "text4": "A draft is saved in this browser only.",
+  "text5": "Remove draft",
+  "text6": "What do you need?",
+  "text7": "What have you sorted?",
+  "text8": "I will count bags",
+  "text9": "I know the weight in kg",
+  "text10": "Not sure if something is accepted?",
+  "link8": {
+    "text": "Look it up first",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text11": "Where and when?",
+  "text12": "Area",
+  "text13": "Choose an area",
+  "text14": "Preferred day",
+  "text15": "Preferred time",
+  "text16": "Who should we contact?",
+  "text17": "Name",
+  "text18": "Mobile number",
+  "text19": "Address",
+  "text20": "Access note (optional)",
+  "text21": "I understand this is a request. The operator confirms the day, what is accepted and any charge.",
+  "text22": "Continue on WhatsApp",
+  "text23": "Nothing is paid on this site. Read the",
+  "link9": {
+    "text": "estimate terms",
+    "href": "/policy#estimates",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text24": "and",
+  "link10": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text25": "Estimate slip",
+  "text26": "Weight × sample rate, minus the pickup charge. The final weight, acceptance and charge are confirmed by the operator at your gate.",
+  "text27": "Continue",
+  "text28": "Got a bag by the door?",
+  "link11": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text29": "Ferot means “returned”. We collect sorted material from homes and small businesses in Dhaka.",
+  "text30": "Collection",
+  "link12": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Estimate",
+    "href": "/#estimate",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text31": "Rules",
+  "link17": {
+    "text": "Check before bagging",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Accepted materials",
+    "href": "/policy#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Contamination",
+    "href": "/policy#contamination",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Cancellations",
+    "href": "/policy#cancellations",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text32": "Contact",
+  "link22": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text33": "Sample rates and routes",
+  "text34": "No payment on this site",
+  "text35": "Ferot",
+  "link23": {
+    "text": "What we collect",
+    "href": "/#materials",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Sorting check",
+    "href": "/#check",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "How it works",
+    "href": "/#how",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Service areas",
+    "href": "/#areas",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "For businesses",
+    "href": "/business",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Request a pickup",
+    "href": "/pickup",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text36": "Not sure if we take it? Ask us"
+}

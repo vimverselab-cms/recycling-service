@@ -1,0 +1,10 @@
+{
+  "siteName": "Ferot",
+  "titleTemplate": "%s · Ferot",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Ferot",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

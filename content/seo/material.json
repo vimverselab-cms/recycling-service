@@ -1,0 +1,31 @@
+{
+  "title": "Sorting guide: what we accept — Ferot",
+  "description": "Accepted and rejected examples, preparation steps and handling notes for each material we collect.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/1555199/pexels-photo-1555199.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Sorting guide: what we accept — Ferot",
+    "description": "Accepted and rejected examples, preparation steps and handling notes for each material we collect.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Sorting guide: what we accept — Ferot",
+    "description": "Accepted and rejected examples, preparation steps and handling notes for each material we collect."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F5EF\">"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Ferot — recycling pickup from homes and small businesses in Dhaka",
+  "description": "Collection of sorted paper, cardboard, plastic, metal, glass and small electronics from homes and small businesses in Dhaka. Check the rules and request a pickup on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/1555199/pexels-photo-1555199.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Ferot — recycling pickup from homes and small businesses in Dhaka",
+    "description": "Collection of sorted paper, cardboard, plastic, metal, glass and small electronics from homes and small businesses in Dhaka. Check the rules and request a pickup on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Ferot",
+    "areaServed": "Dhaka, Bangladesh",
+    "description": "Collection of sorted paper, cardboard, plastic, metal, glass and small electronics from homes and small businesses in Dhaka. Check the rules and request a pickup on WhatsApp."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#F7F5EF\">"
+  ]
+}
